@@ -44,11 +44,11 @@ Microsoft Learn distinguishes three built-in local roles. Choose by the result y
 
 | Mode | What it does | Use it when |
 | --- | --- | --- |
-| Ask | Explains and analyzes without changing files or invoking tools | Comparing approaches, finding edge cases, or understanding code |
+| Ask | Explains and analyzes with read-only tools, without changing files | Comparing approaches, finding edge cases, or understanding code |
 | Plan | Researches with read-only tools and creates an implementation plan | Requirements or sequencing need review before edits begin |
 | Agent | Edits files, invokes tools, runs commands, and iterates on failures | The goal is defined and implementation should proceed |
 
-Plan mode does not make code changes. After reviewing its questions and proposed steps, you can start implementation in Agent mode or open the plan as Markdown. Agent mode maintains a working set, streams edits, and can self-correct from compiler or test output, but its work still requires review.
+Ask can use read-only tools such as workspace search; it is not necessarily tool-free. See [VS Code's codebase exploration guide](https://code.visualstudio.com/docs/agents/guides/explore-a-codebase). Plan mode does not make code changes. After reviewing its questions and proposed steps, you can start implementation in Agent mode or open the plan as Markdown. Agent mode maintains a working set, streams edits, and can self-correct from compiler or test output, but its work still requires review.
 
 ### Context controls in chat
 

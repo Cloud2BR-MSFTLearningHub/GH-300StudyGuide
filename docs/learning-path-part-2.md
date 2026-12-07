@@ -52,9 +52,11 @@ flowchart TD
 
 | Mode | Changes files? | Runs tools? | Best use |
 | --- | --- | --- | --- |
-| Ask | No | No | Explanation and exploration |
+| Ask | No | Read-only tools | Explanation and exploration |
 | Plan | No | Read-only analysis | Requirements, design, and sequencing |
 | Agent | Yes | Yes, with configured approvals | Local multi-step implementation |
+
+Ask can use read-only tools to explore a workspace; see the [VS Code guide](https://code.visualstudio.com/docs/agents/guides/explore-a-codebase).
 
 The module's GitHub Skills exercise is important because agent mode is learned through supervision: observe its plan, approve narrowly, inspect intermediate results, and correct course when assumptions are wrong.
 
